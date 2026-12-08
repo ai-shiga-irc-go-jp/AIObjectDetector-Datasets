@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Generated release archives (upload to GitHub Releases instead of committing to Git)
+release_assets/
+*.zip
