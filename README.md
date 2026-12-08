@@ -2,7 +2,7 @@
 
 滋賀県南部産業技術共創センター（Southern Industrial Research Center of Shiga Prefecture）が開発した iOS / iPadOS アプリ **「AI物体検出カウンター」** のモデル構築検証用に作成したサンプルデータセットです。
 
-各データセットは **Ultralytics YOLO** と **Apple Create ML** の両形式でそのまま学習できるよう構成されており、画像内の EXIF（GPS 位置情報等）はすべて削除済みです。
+各データセットは **Ultralytics YOLO** と **Apple Create ML** の両形式でそのまま学習できるよう構成されています。
 
 *English overview follows below.*
 
