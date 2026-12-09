@@ -38,6 +38,9 @@
    yolo detect train data=dataset.yaml model=yolo26n.pt epochs=100 imgsz=640
    ```
 
+### アプリ動作確認用テスト静止画
+Releases ページにて、単体の動作確認用画像 **`nut-r-test-image.jpg`**（1620 × 1080 px / JPEG / EXIF 削除済み / 正解数の目安：表 24 個・裏 26 個、計 50 個）も配布しています。「AI物体検出カウンター」アプリの「静止画ファイルカウント」からそのまま読み込んでテストできます。
+
 ---
 
 ## クレジット・ライセンス

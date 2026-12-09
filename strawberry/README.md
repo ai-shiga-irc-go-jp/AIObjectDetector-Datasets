@@ -47,6 +47,9 @@
    yolo detect train data=dataset.yaml model=yolo26n.pt epochs=100 imgsz=640
    ```
 
+### アプリ動作確認用テスト動画
+Releases ページにて、単体の動作確認用動画 **`strawberry-test-video.mp4`**（1920 × 1080 px / 約 13 秒 / 無音 / GPS・メタデータ削除済み / 正解数の目安：合計 99 個 / 協力：株式会社電農舎）も配布しています。「AI物体検出カウンター」アプリの「動画ファイルカウント」からそのまま読み込んでテストできます。
+
 ---
 
 ## クレジット・ライセンス

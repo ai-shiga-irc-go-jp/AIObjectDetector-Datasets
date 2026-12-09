@@ -19,6 +19,15 @@
 | **いちご熟度別検出** | `strawberry-dataset-v1.0.zip` | 73 枚 | 1,009 個 | 10 クラス（`01`〜`10`） | 協力：株式会社電農舎 |
 | **ナット表裏検出** | `nut-r-dataset-v1.0.zip` | 7 枚 | 184 個 | 2 クラス（`nut`, `nut-r`） | 表裏判別サンプル |
 
+### アプリ動作確認用テスト素材（単体ダウンロード）
+
+「AI物体検出カウンター」アプリの動画・静止画カウント機能をすぐにお試しいただけるテスト素材も、同じ **Releases** ページから単体ファイルとしてダウンロードできます（ZIP 解凍不要・メタデータ／音声削除済み）：
+
+| 用途 | ファイル名 | 形式・仕様 | 正解数の目安 | 備考 |
+| :--- | :--- | :--- | :--- | :--- |
+| **いちご連続カウント用テスト動画** | `strawberry-test-video.mp4` | MP4（H.264 / 1920×1080 / 約 13 秒 / 無音 / 約 17 MB） | 合計 99 個 | 協力：株式会社電農舎 |
+| **ナット表裏カウント用テスト静止画** | `nut-r-test-image.jpg` | JPEG（1620×1080 / 約 0.6 MB） | 表 24 個 / 裏 26 個（計 50 個） | 表裏判別サンプル |
+
 ---
 
 ## ZIP ファイルの構成
@@ -52,9 +61,9 @@
 
 ## ライセンス・クレジット
 
-- 本リポジトリ内のデータセットは **Creative Commons Attribution 4.0 International (CC BY 4.0)** ライセンスのもとで公開されています（詳細は [LICENSE](./LICENSE) を参照）。
-- **いちごデータセット協力**：株式会社電農舎（Dennosha Co., Ltd.）
-- 本データセットは無保証で提供され、利用により生じた損害について当センターおよび協力機関は一切の責任を負いません。
+- 本リポジトリ内のデータセットおよびテスト素材は **Creative Commons Attribution 4.0 International (CC BY 4.0)** ライセンスのもとで公開されています（詳細は [LICENSE](./LICENSE) を参照）。
+- **いちごデータセット・テスト動画協力**：株式会社電農舎（Dennosha Co., Ltd.）
+- 本データセットおよびテスト素材は無保証で提供され、利用により生じた損害について当センターおよび協力機関は一切の責任を負いません。
 
 ---
 
@@ -62,6 +71,7 @@
 
 Sample object detection datasets created by the **Southern Industrial Research Center of Shiga Prefecture** for training and testing CoreML models with **AI Object Detection Counter**.
 
-- **Download**: Get `strawberry-dataset-v1.0.zip` (73 images, 1,009 boxes, 10 ripeness classes — *in collaboration with Dennosha Co., Ltd.*) and `nut-r-dataset-v1.0.zip` (7 images, 184 boxes, `nut` / `nut-r`) from the **[Releases](https://github.com/ai-shiga-irc-go-jp/AIObjectDetector-Datasets/releases)** page.
-- **Dual Format Ready**: Each archive contains EXIF/GPS-stripped JPEGs, YOLO labels (`labels/*.txt` + `dataset.yaml`), and Apple Create ML annotations (`images/annotations.json`).
+- **Download (Training Datasets)**: Get `strawberry-dataset-v1.0.zip` (73 images, 1,009 boxes, 10 ripeness classes — *in collaboration with Dennosha Co., Ltd.*) and `nut-r-dataset-v1.0.zip` (7 images, 184 boxes, `nut` / `nut-r`) from the **[Releases](https://github.com/ai-shiga-irc-go-jp/AIObjectDetector-Datasets/releases)** page.
+- **Download (App Test Media)**: Standalone metadata-stripped test samples are also available on the same **[Releases](https://github.com/ai-shiga-irc-go-jp/AIObjectDetector-Datasets/releases)** page for immediate testing in the iOS/iPadOS app — `strawberry-test-video.mp4` (13 s silent 1080p MP4, ground truth: 99 strawberries, *in collaboration with Dennosha Co., Ltd.*) and `nut-r-test-image.jpg` (1620×1080 JPEG, ground truth: 24 front / 26 back).
+- **Dual Format Ready**: Each training archive contains EXIF/GPS-stripped JPEGs, YOLO labels (`labels/*.txt` + `dataset.yaml`), and Apple Create ML annotations (`images/annotations.json`).
 - **License**: [CC BY 4.0](./LICENSE) — please provide attribution when sharing or adapting.
