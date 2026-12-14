@@ -39,6 +39,7 @@
 ├── README.md            # データ詳細・クラス内訳・使い方
 ├── LICENSE              # CC BY 4.0 ライセンス
 ├── dataset.yaml         # Ultralytics YOLO 用設定ファイル
+├── classes.txt          # X-AnyLabeling 等での YOLO 読み込み用クラス一覧
 ├── images/              # EXIF(GPS)削除済み JPEG 画像 + Create ML 用 annotations.json
 └── labels/              # YOLO 形式アノテーション (.txt)
 ```
@@ -46,6 +47,7 @@
 ### 使い方
 - **Apple Create ML**：「Object Detection」プロジェクトを作成し、`images/` フォルダをそのまま Training Data へドラッグ＆ドロップするだけで学習できます。
 - **Ultralytics YOLO**：`dataset.yaml` を指定して学習できます（例：`yolo detect train data=dataset.yaml model=yolo26n.pt epochs=100 imgsz=640`）。
+- **X-AnyLabeling**：`images/` フォルダを開いたあと、メニューの **Upload → Upload YOLO-HBB Annotations** で `classes.txt` と `labels/` フォルダを指定するとアノテーションを読み込めます。
 - 独自データセットで YOLO 形式から Create ML 形式へ変換したい場合は、同梱の [scripts/yolo_to_createml.py](./scripts/yolo_to_createml.py) も利用できます。
 
 ---

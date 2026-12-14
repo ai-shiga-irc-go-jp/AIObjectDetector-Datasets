@@ -12,7 +12,7 @@
 | 画像枚数 | 7 枚（5568 × 3712 px, JPEG, EXIF 削除済み） |
 | アノテーション総数 | 184 個 |
 | クラス数 | 2 クラス（`nut` / `nut-r`） |
-| 対応形式 | Ultralytics YOLO（`labels/*.txt` + `dataset.yaml`） / Apple Create ML（`images/annotations.json`） |
+| 対応形式 | Ultralytics YOLO（`labels/*.txt` + `dataset.yaml` + `classes.txt`） / Apple Create ML（`images/annotations.json`） |
 | ライセンス | CC BY 4.0（出典明記で商用含め利用可） |
 
 ### クラス別アノテーション数
@@ -37,6 +37,10 @@
    ```bash
    yolo detect train data=dataset.yaml model=yolo26n.pt epochs=100 imgsz=640
    ```
+
+### X-AnyLabeling でアノテーションを確認・編集する場合
+1. X-AnyLabeling で **File → Open Dir** から解凍フォルダ内の **`images/`** を開きます。
+2. メニューの **Upload → Upload YOLO-HBB Annotations** を選び、クラス一覧に **`classes.txt`**、ラベルフォルダに **`labels/`** を指定すると枠が読み込まれます。
 
 ### アプリ動作確認用テスト静止画
 Releases ページにて、単体の動作確認用画像 **`nut-r-test-image.jpg`**（1620 × 1080 px / JPEG / EXIF 削除済み / 正解数の目安：表 24 個・裏 26 個、計 50 個）も配布しています。「AI物体検出カウンター」アプリの「静止画ファイルカウント」からそのまま読み込んでテストできます。

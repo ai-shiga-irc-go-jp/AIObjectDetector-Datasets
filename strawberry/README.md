@@ -13,7 +13,7 @@
 | 画像枚数 | 73 枚（4032 × 3024 px, JPEG, EXIF/GPS 削除済み） |
 | アノテーション総数 | 1,009 個 |
 | クラス数 | 10 クラス（熟度 `01` 〜 `10`） |
-| 対応形式 | Ultralytics YOLO（`labels/*.txt` + `dataset.yaml`） / Apple Create ML（`images/annotations.json`） |
+| 対応形式 | Ultralytics YOLO（`labels/*.txt` + `dataset.yaml` + `classes.txt`） / Apple Create ML（`images/annotations.json`） |
 | ライセンス | CC BY 4.0（出典明記で商用含め利用可） |
 
 ### クラス別アノテーション数
@@ -46,6 +46,10 @@
    ```bash
    yolo detect train data=dataset.yaml model=yolo26n.pt epochs=100 imgsz=640
    ```
+
+### X-AnyLabeling でアノテーションを確認・編集する場合
+1. X-AnyLabeling で **File → Open Dir** から解凍フォルダ内の **`images/`** を開きます。
+2. メニューの **Upload → Upload YOLO-HBB Annotations** を選び、クラス一覧に **`classes.txt`**、ラベルフォルダに **`labels/`** を指定すると枠が読み込まれます。
 
 ### アプリ動作確認用テスト動画
 Releases ページにて、単体の動作確認用動画 **`strawberry-test-video.mp4`**（1920 × 1080 px / 約 13 秒 / 無音 / GPS・メタデータ削除済み / 正解数の目安：合計 99 個 / 協力：株式会社電農舎）も配布しています。「AI物体検出カウンター」アプリの「動画ファイルカウント」からそのまま読み込んでテストできます。
